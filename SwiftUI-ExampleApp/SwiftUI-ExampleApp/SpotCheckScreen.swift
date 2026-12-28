@@ -23,7 +23,8 @@ struct HomeScreen: View {
             .padding()
         }
         .onAppear {
-            spotCheck.TrackScreen(screen: "HomeScreen")
+            let options = e2eTrackOptions()
+            spotCheck.TrackScreen(screen: "SpotCheckScreen", userDetails: options?.user ?? [:], variables: options?.variables ?? [:])
         }
     }
 }
@@ -44,7 +45,8 @@ struct NetworkScreen: View {
             .padding()
         }
         .onAppear {
-            spotCheck.TrackScreen(screen: "NetworkScreen")
+            let options = e2eTrackOptions()
+            spotCheck.TrackScreen(screen: "NetworkScreen", userDetails: options?.user ?? [:], variables: options?.variables ?? [:])
         }
     }
 }

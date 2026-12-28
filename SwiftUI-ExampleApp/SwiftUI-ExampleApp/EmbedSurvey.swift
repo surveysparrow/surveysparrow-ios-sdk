@@ -26,6 +26,7 @@ struct EmbeddedSurveyView: UIViewControllerRepresentable {
         if isSurveyActive {
             let surveyView = SsSurveyView(properties: properties)
             surveyView.surveyDelegate = SurveyDelegate()
+            if e2e("ss_classic_nps") == "true" { surveyView.surveyType = .NPS }
             surveyView.loadEmbedSurvey(domain: domain, token: token, params: params)
             uiViewController.view.addSubview(surveyView)
             surveyView.translatesAutoresizingMaskIntoConstraints = false
