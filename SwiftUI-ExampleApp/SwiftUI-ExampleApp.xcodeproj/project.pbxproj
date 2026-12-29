@@ -247,7 +247,7 @@
 			);
 			mainGroup = 704472C22B6A1D5800EF81A6;
 			packageReferences = (
-				FA1FB2562FAA3A0A005EE593 /* XCRemoteSwiftPackageReference "surveysparrow-ios-sdk" */,
+				FA1FB2562FAA3A0A005EE593 /* XCLocalSwiftPackageReference ".." */,
 			);
 			productRefGroup = 704472CC2B6A1D5800EF81A6 /* Products */;
 			projectDirPath = "";
@@ -463,6 +463,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SwiftUI-ExampleApp/Info.plist";
 				INFOPLIST_KEY_NSCameraUsageDescription = Required;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need access to your microphone to record your answers.";
 				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "";
 				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "";
@@ -496,6 +497,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SwiftUI-ExampleApp/Info.plist";
 				INFOPLIST_KEY_NSCameraUsageDescription = Required;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need access to your microphone to record your answers.";
 				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "";
 				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "";
@@ -633,16 +635,12 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		FA1FB2562FAA3A0A005EE593 /* XCRemoteSwiftPackageReference "surveysparrow-ios-sdk" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/surveysparrow/surveysparrow-ios-sdk";
-			requirement = {
-				kind = exactVersion;
-				version = 1.2.8;
-			};
+/* Begin XCLocalSwiftPackageReference section */
+		FA1FB2562FAA3A0A005EE593 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
 		};
-/* End XCRemoteSwiftPackageReference section */
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		7011636C2C0F3A2C00BA54D0 /* SurveySparrowSdk */ = {
