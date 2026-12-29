@@ -13,13 +13,7 @@ import SurveySparrowSdk
 import SwiftUI
 
 @available(iOS 15.0, *)
-var tabSpotCheck = Spotcheck(
-    domainName: "",
-    targetToken: "",
-    userDetails: [:],
-    surveyDelegate: SsDelegate(),
-    isUIKitApp: true
-)
+var tabSpotCheck = e2eSpotcheck()
 
 @available(iOS 15.0, *)
 class TabViewController: UIViewController {}
